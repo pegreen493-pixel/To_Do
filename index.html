@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks</title>
+    <!-- Google font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h2>To Do List</h2>
+        <p id="date-display"></p>
+    </header>
+    
+    <div class="input-group">
+        <input type="text" id="taskTitle" placeholder="Task Title...">
+        <textarea id="taskDesc" placeholder="Describe the mission..."></textarea>
+        
+        <div class="row">
+            <select id="taskPriority">
+                <option value="low">Low Priority</option>
+                <option value="moderate">Moderate Priority</option>
+                <option value="extreme">Extreme Priority</option>
+            </select>
+            <input type="date" id="taskDeadline">
+        </div>
+        
+        <button id="add-btn">Add to the List</button>
+    </div>
+
+    <div id="taskList">
+        </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
